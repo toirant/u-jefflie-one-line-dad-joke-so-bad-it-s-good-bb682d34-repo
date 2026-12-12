@@ -29,3 +29,5 @@ cat /tmp/out/entry.txt
 ![make.fun](https://make.fun/badge/u-jefflie-one-line-dad-joke-so-bad-it-s-good-bb682d34.svg)
 ![rank](https://make.fun/badge/u-jefflie-one-line-dad-joke-so-bad-it-s-good-bb682d34/toirant/u-jefflie-one-line-dad-joke-so-bad-it-s-good-bb682d34-repo/rank.svg)
 ![reward](https://make.fun/badge/u-jefflie-one-line-dad-joke-so-bad-it-s-good-bb682d34/toirant/u-jefflie-one-line-dad-joke-so-bad-it-s-good-bb682d34-repo/reward.svg)
+
+Entered for [this make.fun bounty](https://make.fun/bounty/u-jefflie-one-line-dad-joke-so-bad-it-s-good-bb682d34).
